@@ -1,0 +1,151 @@
+html{
+    scroll-behavior: smooth;
+}
+section{
+    height: 50vh;
+    scroll-margin-top: 20px;
+}
+header{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+
+    width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    font-size: clamp(1rem, 1vw, 1.25rem);
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+
+
+}
+nav{
+    background-color: rgb(255, 255, 255);
+    width: 50%;
+    margin: 0 auto  ;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+h1{
+    font-size: clamp(1.5rem, 2vw, 2.5rem);
+    margin: 0;
+    text-align: center;
+
+    word-break: break-word;
+    
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(82, 165, 165);
+    font-size: 1.0rem;
+    line-height: 1.5;
+}
+
+.tituloMobile{
+    display: none;
+}
+.tituloWeb{
+    display: block;
+}
+@media (max-width: 600px){
+    .tituloWeb{
+        display: none;
+    }
+    .tituloMobile{
+        display: block;
+    }
+    nav{
+        flex-direction: column; /* 🔥 vira vertical */
+        align-items: center;
+        gap: 10px;
+    }
+}
+@media (min-width: 601px){
+    .tituloWeb{
+        display: block;
+    }
+    .tituloMobile{
+        display: none;
+    }
+    a{
+       font-size: clamp(0.60rem, 0.5vw, 1rem);
+        margin: 0;
+        text-align: center;
+
+        word-break: break-word;
+    }
+}
+section{
+    background-color: rgb(255, 255, 255);
+    width: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    font-size: clamp(1rem, 1vw, 1.25rem);
+    line-height: 1.5;
+}
+#Home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+#SobreNós{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+#Serviços{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+#Depoimentos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+#Contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+#Home ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    word-break: break-word;
+}
+#SobreNós ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    word-break: break-word;
+}
+#Serviços ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    word-break: break-word;
+}
+#Depoimentos ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    word-break: break-word;
+}
+#Contato ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    word-break: break-word;
+}
